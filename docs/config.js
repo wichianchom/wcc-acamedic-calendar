@@ -5,4 +5,4 @@
  *
  * ถ้าเว้นว่างไว้ หน้าเว็บจะเปิดเป็นโหมดทดลอง ข้อมูลเก็บในเบราว์เซอร์ของแต่ละคนเท่านั้น
  */
-window.WCC_API_URL = '';
+window.WCC_API_URL = 'https://script.google.com/macros/s/AKfycbx0idA22qyldy39NLIa21fER4CK_GmZFk5Hd0DdDg9VrwDgwsP5XmeiX4Elze0bgxZzOA/exec';
